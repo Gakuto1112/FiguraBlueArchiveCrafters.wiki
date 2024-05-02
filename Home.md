@@ -1,1 +1,3 @@
-Welcome to the FiguraBlueArchiveCharacters wiki!
+このWikiには私（[Gakuto1112](https://github.com/Gakuto1112)）自身に対する覚え書きを目的とした、記事が掲載されています。私以外の方にとっては、有益な情報ではないかもしれません。
+
+各記事には、右側のサイドバーからアクセスできます。
