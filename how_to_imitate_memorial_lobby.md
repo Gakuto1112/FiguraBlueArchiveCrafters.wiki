@@ -21,7 +21,8 @@
   - おすすめのシェーダーパックは[Complementary Shaders](https://modrinth.com/shader/complementary-unbound)です。
 - [Freecam](https://modrinth.com/mod/freecam)
   - プレイヤーの位置や向きを維持したまま自由にカメラを動かすことができます。ポージング中に別視点からモデルを確認したい場合に便利です。
-- [fabrishot](https://modrinth.com/mod/fabrishot)ゲームの解像度よりも大きいスクリーンショットを撮影できます。
+- [fabrishot](https://modrinth.com/mod/fabrishot)
+  - ゲームの解像度よりも大きいスクリーンショットを撮影できます。
   - シェーダーパックを用いる場合、露光時間が必要な場合は、modオプションの`Capture delay`の値を大きくすることで露光時間を確保することができる。
 
 ## 手順
