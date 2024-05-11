@@ -1,2 +1,3 @@
 - [ホーム](https://github.com/Gakuto1112/FiguraBlueArchiveCharacters/wiki)
+- [アバター製作に必要なもの](https://github.com/Gakuto1112/FiguraBlueArchiveCharacters/wiki/things_needed_to_make_avatar)
 - [メモリアルロビーの再現方法](https://github.com/Gakuto1112/FiguraBlueArchiveCharacters/wiki/how_to_imitate_memorial_lobby)
