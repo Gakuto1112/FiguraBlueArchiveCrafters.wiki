@@ -1,6 +1,6 @@
 # アバターコマンド
 このプロジェクトのアバターには、マインクラフトのチャット欄に入力することで実行できるコマンドがあります。
-このページでは、これらのコマンドについて解説します。
+この記事では、これらのコマンドについて解説します。
 
 ## Figuraコマンド
 [Figura](https://modrinth.com/mod/figura)には、チャット欄で実行できるコマンドが用意されています。
@@ -24,7 +24,7 @@
 ```
 Zombiesモードを有効化します。
 このモードは、[Hypixel Zombies](https://w.atwiki.jp/hypixeljp/pages/225.html)で利用でき、アバターをHypixel Zombies向けに適用します。
-詳しくは、別記事をご覧ください。
+詳しくは、[Zombiesモードの記事](./zombies_mode.md)をご覧ください。
 
 ### pings.disableZombiesMode()
 ```
@@ -32,7 +32,7 @@ Zombiesモードを有効化します。
 ```
 Zombiesモードを無効化します。
 
-Zombiesモードについては、別記事をご覧ください。
+Zombiesモードについては、[Zombiesモードの記事](./zombies_mode.md)をご覧ください。
 
 ### pings.setHaloForceRender()
 ```
