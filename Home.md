@@ -1,4 +1,7 @@
-このWikiには私（[Gakuto1112](https://github.com/Gakuto1112)）自身に対する覚え書きを目的とした、記事が掲載されています。
-私以外の方にとっては、有益な情報ではないかもしれません。
+# FiguraBlueArchiveCharacters
+スマートフォンゲーム「[ブルーアーカイブ](https://bluearchive.jp/)」に登場するキャラクターを再現した、[Minecraft](https://www.minecraft.net/ja-jp) Java EditionのスキンMod「[Figura](https://modrinth.com/mod/figura)」で使用できるアバターデータです。
 
-各記事には、右側のサイドバーからアクセスできます。
+![サムネイル](./images/home/thumbnail.jpg)
+
+このWikiには[README](https://github.com/Gakuto1112/FiguraBlueArchiveCharacters)には載っていない追加情報を記載しています。
+各記事へは右のサイドバーからアクセスできます。
