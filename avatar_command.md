@@ -24,7 +24,7 @@
 ```
 Zombiesモードを有効化します。
 このモードは、[Hypixel Zombies](https://w.atwiki.jp/hypixeljp/pages/225.html)で利用でき、アバターをHypixel Zombies向けに適用します。
-詳しくは、[Zombiesモードの記事](./zombies_mode.md)をご覧ください。
+詳しくは、[Zombiesモードの記事](https://github.com/Gakuto1112/FiguraBlueArchiveCharacters/wiki/zombies_mode)をご覧ください。
 
 ### pings.disableZombiesMode()
 ```
@@ -32,7 +32,7 @@ Zombiesモードを有効化します。
 ```
 Zombiesモードを無効化します。
 
-Zombiesモードについては、[Zombiesモードの記事](./zombies_mode.md)をご覧ください。
+Zombiesモードについては、[Zombiesモードの記事](https://github.com/Gakuto1112/FiguraBlueArchiveCharacters/wiki/zombies_mode)をご覧ください。
 
 ### pings.setHaloForceRender()
 ```
