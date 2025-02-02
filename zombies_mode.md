@@ -35,7 +35,7 @@ Zombiesモードを有効化するには次のコマンドをチャット欄で�
 ## BGMプレイリスト
 Zombiesモードを使用してZombiesをプレイするにあたり、没入感が増すBGMのプレイリストを作成しました。
 以下のリンクよりご利用ください。
-なお、プレイリスト内の動画が全て他者様製です。
+なお、プレイリスト内の動画は全て他者様製です。
 今後動画が利用できなくなることがありますのでご了承ください。
 
 https://www.youtube.com/playlist?list=PLTN-ereqPxq-FeRHaGEgT8fM27oiGbkqx
