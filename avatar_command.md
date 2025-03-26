@@ -46,7 +46,7 @@ Zombiesモードについては、[Zombiesモードの記事](https://github.com
 
 ## applyAvatar()
 ```
-/figura run pings.setHaloForceRender(<プレイヤー名: string>)
+/figura run applyAvatar(<プレイヤー名: string>)
 ```
 **（これはデバッグ用のコマンドです。リリース用のアバターでは使用できません。）**
 
