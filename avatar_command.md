@@ -44,7 +44,7 @@ Zombiesモードについては、[Zombiesモードの記事](https://github.com
 それ故に、一部Mod環境下ではヘイローが描画されないことがあります。
 その場合に、こちらのコマンドでヘイローを強制的に描画させてください。
 
-## applyAvatar()
+### applyAvatar()
 ```
 /figura run applyAvatar(<プレイヤー名: string>)
 ```
